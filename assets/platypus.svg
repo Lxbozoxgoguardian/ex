@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" fill="none" role="img" aria-label="Platypus icon">
+  <defs>
+    <linearGradient id="g" x1="32" y1="32" x2="224" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#2FE2C8"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect x="22" y="22" width="212" height="212" rx="52" fill="url(#g)" filter="url(#s)"/>
+  <path d="M78 150c0-28 22-50 50-50s50 22 50 50" stroke="#09111F" stroke-width="16" stroke-linecap="round"/>
+  <path d="M72 152c10-10 34-18 56-18s46 8 56 18c-8 20-32 38-56 38s-48-18-56-38z" fill="#09111F" opacity="0.95"/>
+  <circle cx="104" cy="120" r="8" fill="#09111F"/>
+  <circle cx="152" cy="120" r="8" fill="#09111F"/>
+  <path d="M128 78c16 0 30 10 36 24" stroke="#09111F" stroke-width="12" stroke-linecap="round" opacity="0.75"/>
+</svg>
+

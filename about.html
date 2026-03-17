@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="About PlatypusFN — what to expect, upload schedule, and links." />
+    <title>About • PlatypusFN</title>
+
+    <link rel="icon" href="assets/platypus.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./" aria-label="PlatypusFN home">
+          <img class="brand-mark" src="assets/platypus.svg" alt="" width="32" height="32" />
+          <span class="brand-name">PlatypusFN</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="./">Home</a>
+          <a class="nav-link" href="videos.html">Videos</a>
+          <a class="nav-link" href="about.html" aria-current="page">About</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span aria-hidden="true">◐</span>
+          </button>
+          <a class="button button-primary" href="#" data-channel-link>Subscribe</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">About</p>
+          <h1 class="page-title">Meet PlatypusFN</h1>
+          <p class="page-subtitle">
+            A simple one-page snapshot you can link in your YouTube description.
+          </p>
+          <div class="page-actions">
+            <a class="button button-primary" href="#" data-channel-link>Visit channel</a>
+            <a class="button button-ghost" href="videos.html">Videos</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid grid-2">
+          <article class="card">
+            <h2 class="card-heading">What I post</h2>
+            <ul class="list">
+              <li>Fortnite highlights (ranked + casual)</li>
+              <li>Creative warmups & mechanics</li>
+              <li>Shorts: quick clips, tips, and moments</li>
+            </ul>
+            <p class="muted">
+              Customize this text to match your actual content style.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2 class="card-heading">Upload schedule</h2>
+            <div class="pill-row" aria-label="Example schedule">
+              <span class="pill">Weekly upload</span>
+              <span class="pill">Shorts in-between</span>
+              <span class="pill">Live: optional</span>
+            </div>
+            <p class="muted">
+              Tip: Keep this accurate so new viewers know when to come back.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Links</h2>
+            <p class="section-subtitle">Update URLs in <code>script.js</code>.</p>
+          </div>
+          <div class="grid grid-3">
+            <a class="link-card" href="#" data-channel-link>
+              <div class="link-card-title">YouTube</div>
+              <div class="muted">Channel</div>
+            </a>
+            <a class="link-card" href="#" data-social="tiktok">
+              <div class="link-card-title">TikTok</div>
+              <div class="muted">Short clips</div>
+            </a>
+            <a class="link-card" href="#" data-social="twitter">
+              <div class="link-card-title">X / Twitter</div>
+              <div class="muted">Updates</div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="faq">
+            <h2 class="section-title">FAQ</h2>
+            <details class="faq-item">
+              <summary>Can I host this on GitHub Pages?</summary>
+              <p>Yes — it’s plain HTML/CSS/JS with relative links.</p>
+            </details>
+            <details class="faq-item">
+              <summary>How do I update the videos?</summary>
+              <p>Edit the <code>VIDEO_IDS</code> array in <code>script.js</code>.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I add a custom domain?</summary>
+              <p>Yes — add a <code>CNAME</code> file at the repo root (optional).</p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-brand">
+            <img src="assets/platypus.svg" alt="" width="22" height="22" />
+            <span>PlatypusFN</span>
+          </div>
+          <p class="muted">Static site template designed for GitHub Pages.</p>
+        </div>
+        <div class="footer-right">
+          <a class="footer-link" href="./">Home</a>
+          <a class="footer-link" href="videos.html">Videos</a>
+          <a class="footer-link" href="#" data-channel-link>YouTube</a>
+          <span class="muted">© <span data-year></span></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
